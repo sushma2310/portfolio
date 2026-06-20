@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Hakmart",
+    "description": "A dynamic e-commerce retail platform offering a wide range of products with a seamless, user-friendly shopping experience and optimized checkout.",
+    "image": "/projects/hakmart.png",
+    "tags": ["WooCommerce", "E-commerce", "Retail"],
+    "liveUrl": "https://hakmart.com/"
+  },
+  {
+    "id": 2,
+    "title": "CreateUrBrainz",
+    "description": "A professional service-oriented corporate website focused on engaging user experiences, clear communication, and brand growth.",
+    "image": "/projects/createurbrainz.png",
+    "tags": ["WordPress", "Business", "Services"],
+    "liveUrl": "https://createurbrainz.com/"
+  },
+  {
+    "id": 3,
+    "title": "SV Handicrafts & Pooja Stores",
+    "description": "A robust online store specializing in brass items and traditional Pooja products, featuring dynamic product filtering and secure payments.",
+    "image": "/projects/svhandicrafts.png",
+    "tags": ["WooCommerce", "E-commerce", "Handicrafts"],
+    "liveUrl": "https://svhandicrafts.com/"
+  },
+  {
+    "id": 4,
+    "title": "The Travel Aide",
+    "description": "A comprehensive travel agency platform featuring custom tour packages, destination guides, and seamless booking inquiries.",
+    "image": "/projects/travelaide.png",
+    "tags": ["WordPress", "Travel", "Booking"],
+    "liveUrl": "https://thetravelaide.org/"
+  },
+  {
+    "id": 5,
+    "title": "Campmates",
+    "description": "An outdoor adventure and camping platform designed to connect nature enthusiasts with top campsites and unforgettable experiences.",
+    "image": "/projects/campmates.png",
+    "tags": ["WordPress", "Outdoor", "Tourism"],
+    "liveUrl": "https://campmatesin.com/"
+  },
+  {
+    "id": 6,
+    "title": "SeaToHome",
+    "description": "A specialized online storefront designed for fast, reliable browsing and ordering of premium seafood and fresh goods.",
+    "image": "/projects/seatohome.png",
+    "tags": ["WooCommerce", "E-commerce", "Grocery"],
+    "liveUrl": "https://seatohome.shop/"
+  }
+]
